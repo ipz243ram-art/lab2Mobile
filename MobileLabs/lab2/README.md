@@ -1,3 +1,4 @@
+
 # Лабораторна робота №2: Списки та навігація у React Native
 
 **Дисципліна:** Розробка мобільних застосунків  
@@ -17,8 +18,7 @@
 
 | Головна (Новини) | Бокове меню | Список контактів |
 | :---: | :---: | :---: |
-| ![Новини](./screenshots/news.png) | ![Меню](./screenshots/menu.png) | ![Контакти](./screenshots/contacts.png) |
-
+| <img src="https://github.com/user-attachments/assets/14af619f-c08d-44ab-b570-b5db46616e9f" width="280" alt="Новини" /> | <img src="https://github.com/user-attachments/assets/60040879-20f3-4056-9e47-82cc789492c3" width="280" alt="Меню" /> | <img src="https://github.com/user-attachments/assets/2ee8c81d-682d-445a-b45a-2ff642de86a2" width="280" alt="Контакти" /> |
 ## Як запустити
 1. Встановити залежності: `npm install`
 2. Запустити сервер: `npx expo start`
